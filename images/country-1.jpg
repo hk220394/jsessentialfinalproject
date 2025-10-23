@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- Sky -->
+  <rect width="800" height="200" fill="#87CEEB"/>
+  <!-- Moon/Sun -->
+  <circle cx="100" cy="60" r="35" fill="#FFD700" opacity="0.9"/>
+  <!-- Mountains -->
+  <polygon points="0,180 150,80 300,150 400,70 550,140 700,100 800,160 800,200 0,200" fill="#8B7355"/>
+  <!-- Ground/Garden -->
+  <rect y="200" width="800" height="200" fill="#90EE90"/>
+  <!-- Cherry blossoms (trees) -->
+  <circle cx="150" cy="160" r="50" fill="#FFB6C1" opacity="0.8"/>
+  <circle cx="650" cy="170" r="55" fill="#FFB6C1" opacity="0.75"/>
+  <!-- Temple structure -->
+  <rect x="350" y="140" width="100" height="80" fill="#8B0000"/>
+  <polygon points="350,140 400,100 450,140" fill="#8B0000"/>
+  <!-- Temple roof detail -->
+  <line x1="360" y1="145" x2="440" y2="145" stroke="#FFD700" stroke-width="3"/>
+  <!-- Garden elements -->
+  <circle cx="250" cy="260" r="15" fill="#228B22"/>
+  <circle cx="550" cy="280" r="18" fill="#228B22"/>
+  <!-- Text overlay -->
+  <text x="400" y="350" font-size="24" font-weight="bold" text-anchor="middle" fill="#FFFFFF" opacity="0.8">Japan - Kyoto Temple</text>
+</svg>

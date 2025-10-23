@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelHub - Your Perfect Destination Awaits</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="nav-brand">✈️ TravelHub</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Perfect Destination</h1>
+            <p>Explore breathtaking locations around the world and plan your next adventure</p>
+            <button class="cta-button" onclick="document.getElementById('destinations').scrollIntoView({behavior: 'smooth'})">
+                Explore Destinations
+            </button>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="introduction">
+        <div class="intro-container">
+            <h2>Welcome to TravelHub</h2>
+            <p>
+                TravelHub is your comprehensive travel guide dedicated to helping you discover the world's most 
+                incredible destinations. Whether you're seeking pristine beaches, spiritual temples, or vibrant cities, 
+                we provide personalized recommendations based on your preferences.
+            </p>
+            <p>
+                Our mission is to inspire wanderlust and make travel planning seamless and enjoyable. Each destination 
+                we feature comes with detailed descriptions, stunning imagery, and insider tips to help you make informed 
+                travel decisions.
+            </p>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <h2>Featured Destinations</h2>
+        <div class="destinations-grid">
+            <!-- Beach Recommendation -->
+            <div class="destination-card">
+                <div class="destination-images">
+                    <img src="images/beach-1.jpg" alt="Tropical Beach Paradise - Maldives" class="dest-image">
+                    <img src="images/beach-2.jpg" alt="Crystal Clear Beach Waters" class="dest-image">
+                </div>
+                <div class="destination-content">
+                    <h3>🏖️ Maldives - Paradise Beach</h3>
+                    <p>Experience the ultimate tropical paradise with pristine white sand beaches, crystal-clear turquoise waters, and world-class resorts. The Maldives offers perfect weather year-round and is ideal for relaxation, water sports, and snorkeling.</p>
+                    <div class="destination-details">
+                        <span class="tag">Beach</span>
+                        <span class="tag">Tropical</span>
+                        <span class="tag">Resort</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Temple Recommendation -->
+            <div class="destination-card">
+                <div class="destination-images">
+                    <img src="images/temple-1.jpg" alt="Angkor Wat Temple Complex - Cambodia" class="dest-image">
+                    <img src="images/temple-2.jpg" alt="Ancient Temple Architecture" class="dest-image">
+                </div>
+                <div class="destination-content">
+                    <h3>🏛️ Angkor Wat - Sacred Temple</h3>
+                    <p>Discover one of the world's largest religious monuments, a UNESCO World Heritage Site and masterpiece of Khmer architecture. This awe-inspiring temple complex in Cambodia offers a glimpse into ancient civilization and spiritual heritage with intricate stone carvings and breathtaking designs.</p>
+                    <div class="destination-details">
+                        <span class="tag">Temple</span>
+                        <span class="tag">Historic</span>
+                        <span class="tag">UNESCO</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Country Recommendation -->
+            <div class="destination-card">
+                <div class="destination-images">
+                    <img src="images/country-1.jpg" alt="Japan's Traditional Culture - Kyoto Temples" class="dest-image">
+                    <img src="images/country-2.jpg" alt="Japan's Modern Cities - Tokyo Skyline" class="dest-image">
+                </div>
+                <div class="destination-content">
+                    <h3>🗾 Japan - Land of Tradition & Innovation</h3>
+                    <p>Japan seamlessly blends ancient traditions with modern technology. From serene temples and cherry blossoms in Kyoto to the bustling neon lights of Tokyo, experience diverse culture, world-renowned cuisine, and hospitality that makes every visitor feel welcome.</p>
+                    <div class="destination-details">
+                        <span class="tag">Country</span>
+                        <span class="tag">Culture</span>
+                        <span class="tag">Adventure</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <h2>Ready to Start Your Journey?</h2>
+        <p>Get personalized travel recommendations tailored to your preferences</p>
+        <a href="contact.html" class="cta-button">Contact Us Today</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 TravelHub. All rights reserved. | Discover, Explore, Experience</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

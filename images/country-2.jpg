@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- Night sky -->
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <!-- Stars -->
+  <circle cx="100" cy="50" r="2" fill="#FFFFFF"/>
+  <circle cx="200" cy="80" r="1.5" fill="#FFFFFF"/>
+  <circle cx="350" cy="40" r="2" fill="#FFFFFF"/>
+  <circle cx="500" cy="70" r="1.5" fill="#FFFFFF"/>
+  <circle cx="650" cy="45" r="2" fill="#FFFFFF"/>
+  <circle cx="750" cy="85" r="1.5" fill="#FFFFFF"/>
+  <!-- Moon -->
+  <circle cx="750" cy="80" r="30" fill="#FFF8DC" opacity="0.8"/>
+  <!-- Buildings -->
+  <rect x="50" y="180" width="80" height="220" fill="#2a2a3e" stroke="#FFD700" stroke-width="2"/>
+  <rect x="150" y="120" width="100" height="280" fill="#2a2a3e" stroke="#FFD700" stroke-width="2"/>
+  <rect x="270" y="150" width="90" height="250" fill="#2a2a3e" stroke="#FF69B4" stroke-width="2"/>
+  <rect x="380" y="100" width="110" height="300" fill="#2a2a3e" stroke="#FFD700" stroke-width="2"/>
+  <rect x="510" y="160" width="85" height="240" fill="#2a2a3e" stroke="#FF69B4" stroke-width="2"/>
+  <rect x="615" y="140" width="95" height="260" fill="#2a2a3e" stroke="#FFD700" stroke-width="2"/>
+  <!-- Windows (lights) -->
+  <circle cx="70" cy="200" r="5" fill="#FFD700" opacity="0.9"/>
+  <circle cx="90" cy="220" r="5" fill="#FFD700" opacity="0.9"/>
+  <circle cx="170" cy="160" r="5" fill="#FF69B4" opacity="0.9"/>
+  <circle cx="200" cy="200" r="5" fill="#FFD700" opacity="0.9"/>
+  <circle cx="295" cy="180" r="5" fill="#FF69B4" opacity="0.9"/>
+  <circle cx="410" cy="150" r="5" fill="#FFD700" opacity="0.9"/>
+  <circle cx="530" cy="190" r="5" fill="#FF69B4" opacity="0.9"/>
+  <circle cx="640" cy="170" r="5" fill="#FFD700" opacity="0.9"/>
+  <!-- Text overlay -->
+  <text x="400" y="380" font-size="24" font-weight="bold" text-anchor="middle" fill="#FFFFFF" opacity="0.8">Tokyo - Modern Japan</text>
+</svg>

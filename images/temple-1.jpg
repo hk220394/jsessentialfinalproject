@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- Sky -->
+  <rect width="800" height="200" fill="#87CEEB"/>
+  <!-- Clouds -->
+  <ellipse cx="150" cy="50" rx="60" ry="30" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="650" cy="80" rx="80" ry="35" fill="#FFFFFF" opacity="0.6"/>
+  <!-- Ground -->
+  <rect y="200" width="800" height="200" fill="#8B7355"/>
+  <!-- Temple central tower -->
+  <polygon points="400,100 350,200 450,200" fill="#CD853F"/>
+  <rect x="380" y="140" width="40" height="70" fill="#D2691E"/>
+  <!-- Temple sides -->
+  <polygon points="250,140 220,200 280,200" fill="#B8860B"/>
+  <polygon points="550,140 520,200 580,200" fill="#B8860B"/>
+  <!-- Temple base structures -->
+  <rect x="150" y="190" width="500" height="30" fill="#8B7355" stroke="#654321" stroke-width="2"/>
+  <!-- Steps -->
+  <rect x="300" y="220" width="200" height="10" fill="#A0826D"/>
+  <rect x="280" y="235" width="240" height="10" fill="#A0826D"/>
+  <!-- Text overlay -->
+  <text x="400" y="350" font-size="24" font-weight="bold" text-anchor="middle" fill="#FFFFFF" opacity="0.8">Angkor Wat Temple</text>
+</svg>

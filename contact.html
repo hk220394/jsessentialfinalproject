@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - TravelHub</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="nav-brand">✈️ TravelHub</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link active">Contact Us</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Contact Us</h1>
+        <p>Get in touch with our team for personalized travel recommendations</p>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                <p>Have questions or need travel recommendations? We'd love to hear from you! Fill out the form below and our team will respond within 24 hours.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h4>📧 Email</h4>
+                        <p><a href="mailto:info@travelhub.com">info@travelhub.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📱 Phone</h4>
+                        <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📍 Location</h4>
+                        <p>123 Travel Street, Adventure City, AC 12345</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>🕐 Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday - Sunday: 10:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <form id="contactForm" class="contact-form" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="destination">Preferred Destination *</label>
+                        <select id="destination" name="destination" required>
+                            <option value="">Select a destination...</option>
+                            <option value="beach">Beach Destinations</option>
+                            <option value="temple">Temple & Historical Sites</option>
+                            <option value="country">Country Experiences</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <span class="error-message" id="destinationError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="travelType">Travel Type *</label>
+                        <select id="travelType" name="travelType" required>
+                            <option value="">Select travel type...</option>
+                            <option value="adventure">Adventure</option>
+                            <option value="relaxation">Relaxation</option>
+                            <option value="cultural">Cultural</option>
+                            <option value="family">Family</option>
+                            <option value="romantic">Romantic</option>
+                        </select>
+                        <span class="error-message" id="travelTypeError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required placeholder="Tell us about your travel interests and preferences..." rows="5"></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="subscribe" name="subscribe">
+                        <label for="subscribe">Subscribe to our newsletter for travel tips and updates</label>
+                    </div>
+
+                    <button type="submit" class="submit-button">Send Message</button>
+                    <span class="form-message" id="successMessage"></span>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get exclusive travel tips, destination guides, and special offers delivered to your inbox</p>
+        <form id="newsletterForm" class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+            <input type="email" id="newsEmail" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+        <span class="form-message" id="newsMessage"></span>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 TravelHub. All rights reserved. | Discover, Explore, Experience</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- Sky -->
+  <rect width="800" height="150" fill="#E0FFFF"/>
+  <!-- Mountain background -->
+  <polygon points="0,150 200,50 400,100 600,40 800,100 800,150" fill="#DAA520" opacity="0.8"/>
+  <!-- Ground -->
+  <rect y="150" width="800" height="250" fill="#8B7355"/>
+  <!-- Main temple structure -->
+  <rect x="150" y="120" width="500" height="50" fill="#CD853F" stroke="#654321" stroke-width="3"/>
+  <!-- Arches -->
+  <circle cx="250" cy="145" r="25" fill="none" stroke="#654321" stroke-width="2"/>
+  <circle cx="400" cy="145" r="25" fill="none" stroke="#654321" stroke-width="2"/>
+  <circle cx="550" cy="145" r="25" fill="none" stroke="#654321" stroke-width="2"/>
+  <!-- Towers -->
+  <rect x="100" y="80" width="50" height="80" fill="#D2691E" stroke="#654321" stroke-width="2"/>
+  <rect x="650" y="90" width="50" height="70" fill="#D2691E" stroke="#654321" stroke-width="2"/>
+  <!-- Central tower -->
+  <polygon points="375,50 350,120 400,120 375,65" fill="#CD853F" stroke="#654321" stroke-width="2"/>
+  <polygon points="425,50 400,120 450,120 425,65" fill="#CD853F" stroke="#654321" stroke-width="2"/>
+  <!-- Decorative elements -->
+  <circle cx="200" cy="100" r="8" fill="#FFD700"/>
+  <circle cx="600" cy="110" r="8" fill="#FFD700"/>
+  <!-- Text overlay -->
+  <text x="400" y="350" font-size="24" font-weight="bold" text-anchor="middle" fill="#FFFFFF" opacity="0.8">Ancient Architecture</text>
+</svg>
